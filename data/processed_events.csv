@@ -1,1 +1,4 @@
-
+customer_id,event_type,event_date,plan,region,churn_flag
+101,login,2024-01-10,basic,india,0
+102,purchase,2024-01-15,premium,us,0
+103,cancel,2024-02-01,basic,india,1
